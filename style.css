@@ -1,0 +1,37 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgb(255, 174, 214);
+}
+
+.container{
+    text-align: center;
+    background-color: #d457af;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+input,button{
+    padding: 10px 15px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+}
+button{
+    color: aliceblue;
+    background-color: rgb(138, 9, 73);
+    cursor: pointer;
+}
+button:hover{
+ background-color:rgb(201, 39, 120);
+}
+
+#result{
+    font-size: 24px;
+    margin-top: 24px;
+    
+}
